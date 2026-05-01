@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praat maatje</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Kalam:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="pager">
+      <!-- STAP 0: Home -->
+      <div class="step" id="step-home">
+        <div class="step-inner">
+          <div class="logo">
+            <h1>Praat maatje</h1>
+            <p>jouw dagelijkse welzijnscompanion</p>
+          </div>
+
+          <div class="snippet-card" id="homeSnippet"></div>
+
+          <div class="home-ctas">
+            <button id="goEntryBtn" class="btn-primary btn-lg">
+              hoe gaat het vandaag?
+            </button>
+            <button id="goInsightsBtn" class="btn-ghost btn-lg-ghost">
+              jouw inzichten
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- STAP 1: Mood & gewoonten -->
+      <div class="step" id="step-mood">
+        <div class="step-inner">
+          <button id="backToHomeBtn" class="btn-ghost btn-back-entry">
+            terug
+          </button>
+
+          <section class="card">
+            <h2>hoe voel je je op dit moment?</h2>
+            <div class="slider-row">
+              <input type="range" id="moodSlider" min="1" max="10" value="5" />
+              <span class="slider-value" id="moodValue">5</span>
+            </div>
+            <div class="mood-ticks">
+              <span>1</span><span>2</span><span>3</span><span>4</span
+              ><span>5</span><span>6</span><span>7</span><span>8</span
+              ><span>9</span><span>10</span>
+            </div>
+            <div class="mood-labels">
+              <span>heel slecht</span>
+              <span>uitstekend</span>
+            </div>
+          </section>
+
+          <section class="card" id="habitsSection">
+            <h2>gewoonten vandaag</h2>
+            <div class="habits-all-done-banner" id="habitsDoneBanner">
+              je hebt vandaag alles al gehaald
+            </div>
+            <div class="habits-grid">
+              <label class="habit-item">
+                <input type="checkbox" value="sport" />
+                <span class="habit-check"></span>
+                <span class="habit-label">sport</span>
+              </label>
+              <label class="habit-item">
+                <input type="checkbox" value="meditatie" />
+                <span class="habit-check"></span>
+                <span class="habit-label">meditatie</span>
+              </label>
+              <label class="habit-item">
+                <input type="checkbox" value="goed-geslapen" />
+                <span class="habit-check"></span>
+                <span class="habit-label">goed geslapen</span>
+              </label>
+              <label class="habit-item">
+                <input type="checkbox" value="gezond-gegeten" />
+                <span class="habit-check"></span>
+                <span class="habit-label">gezond gegeten</span>
+              </label>
+              <label class="habit-item">
+                <input type="checkbox" value="buiten-geweest" />
+                <span class="habit-check"></span>
+                <span class="habit-label">buiten geweest</span>
+              </label>
+            </div>
+          </section>
+
+          <button id="logBtn" class="btn-primary btn-lg">begin gesprek</button>
+        </div>
+      </div>
+
+      <!-- STAP 2: Chat -->
+      <div class="step" id="step-chat">
+        <header class="chat-header">
+          <div class="header-spacer"></div>
+          <div class="header-center">
+            <div>
+              <div class="agent-name">Praat maatje</div>
+            </div>
+          </div>
+          <div class="header-spacer"></div>
+        </header>
+
+        <div id="messages" class="messages"></div>
+
+        <button id="endBtn" class="btn-end-chat">gesprek sluiten</button>
+
+        <form id="chatForm" class="chat-form">
+          <input
+            type="text"
+            id="messageInput"
+            placeholder="vertel hoe je dag was..."
+            autocomplete="off"
+          />
+          <button type="submit" class="btn-send">→</button>
+        </form>
+      </div>
+
+      <!-- STAP 3: Inzichten -->
+      <div class="step" id="step-insights">
+        <header class="chat-header">
+          <button id="newDayBtn" class="btn-back">← home</button>
+          <div class="header-center">
+            <div>
+              <div class="agent-name">jouw profiel</div>
+            </div>
+          </div>
+          <div class="header-spacer"></div>
+        </header>
+        <div id="insightsContent" class="insights-content"></div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
