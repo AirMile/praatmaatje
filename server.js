@@ -59,9 +59,10 @@ app.post("/api/chat", async (req, res) => {
     res.json(result);
   } catch (err) {
     console.error("[API ERROR]", err.message);
-    res
-      .status(500)
-      .json({ message: "Er ging iets mis.", sources: [], toolsUsed: [] });
+    const userMessage = err.message?.startsWith("Vectorstore niet gevonden")
+      ? "De kennisbasis is nog niet aangemaakt. Voer 'npm run create' uit en herstart de server."
+      : "Er ging iets mis. Probeer het opnieuw.";
+    res.status(500).json({ message: userMessage, sources: [], toolsUsed: [] });
   }
 });
 

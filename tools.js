@@ -12,15 +12,19 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 let vectorStore = null;
 async function getVectorStore() {
   if (!vectorStore) {
-    const embeddings = new AzureOpenAIEmbeddings({
-      azureOpenAIApiEmbeddingsDeploymentName:
-        process.env.AZURE_OPENAI_API_EMBEDDINGS_DEPLOYMENT_NAME,
-    });
-    vectorStore = await FaissStore.load(
-      path.join(__dirname, "documents"),
-      embeddings,
-    );
-    console.log("✅ Vectorstore geladen");
+    const docsPath = path.join(__dirname, "documents");
+    try {
+      const embeddings = new AzureOpenAIEmbeddings({
+        azureOpenAIApiEmbeddingsDeploymentName:
+          process.env.AZURE_OPENAI_API_EMBEDDINGS_DEPLOYMENT_NAME,
+      });
+      vectorStore = await FaissStore.load(docsPath, embeddings);
+      console.log("✅ Vectorstore geladen");
+    } catch {
+      throw new Error(
+        `Vectorstore niet gevonden op ${docsPath}. Voer eerst 'npm run create' uit.`,
+      );
+    }
   }
   return vectorStore;
 }
