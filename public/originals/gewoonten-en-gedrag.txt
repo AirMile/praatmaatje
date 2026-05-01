@@ -1,0 +1,64 @@
+# Gewoonten en Gedragsverandering
+
+## Wat zijn gewoonten?
+
+Gewoonten zijn automatische gedragspatronen die worden getriggerd door specifieke aanwijzingen (cues) in onze omgeving of ons lichaam. Ze worden gevormd door herhaling en opgeslagen in de basale ganglia — een dieper en ouder deel van de hersenen dan de prefrontale cortex, die verantwoordelijk is voor bewuste beslissingen. Dit verklaart waarom gewoonten zo moeilijk te veranderen zijn: ze omzeilen bewust denken.
+
+Charles Duhigg beschreef in "The Power of Habit" de habit loop, bestaande uit drie componenten: de cue (aanwijzing), de routine (het gedrag zelf) en de beloning (reward). De cue triggert de routine, de beloning versterkt het patroon zodat je het vaker herhaalt.
+
+## Het habit loop model
+
+**Cue (aanwijzing)**: Dit kan van alles zijn — een tijdstip, een locatie, een emotie, andere mensen, of een voorgaand gedrag. Voorbeeld: 's ochtends wakker worden (cue) → koffiezetten (routine) → cafeïne en rustmoment (beloning).
+
+**Routine**: Het automatische gedrag zelf. Dit hoeft niet altijd slecht te zijn — zowel gezonde als ongezonde gewoonten volgen dezelfde structuur.
+
+**Beloning**: De reden waarom de routine wordt herhaald. De beloning geeft een gevoel van bevrediging, verlichting of plezier. Ons brein onthoudt welke routines tot beloningen leiden en vergroot de kans dat die routine opnieuw vertoond wordt.
+
+Om een gewoonte te veranderen, kun je de routine aanpassen terwijl je de cue en beloning behoudt. Als je 's avonds uit verveling naar social media grijpt (cue: verveling, beloning: stimulatie), kun je de routine vervangen door een boek lezen of een korte wandeling maken.
+
+## BJ Fogg's Tiny Habits
+
+BJ Fogg benadrukt in zijn boek "Tiny Habits" dat gedragsverandering begint met heel kleine, haalbare stappen. De fout die mensen maken is te groot beginnen — "ik ga elke dag een uur sporten" — wat te snel leidt tot mislukking en demotivatie.
+
+De formule is: Na [bestaande gewoonte], zal ik [nieuwe mini-gewoonte doen].
+- Na het tandenpoetsen zal ik twee minuten stretchoefeningen doen.
+- Na het opstaan zal ik één glas water drinken.
+- Na het lunchen zal ik vijf minuten buiten wandelen.
+
+De sleutel is dat de mini-gewoonte zo klein is dat je geen excuus hebt om het niet te doen. Het gevoel van succes dat volgt, motiveert je om door te gaan en geleidelijk uit te breiden.
+
+## Habit stacking
+
+Habit stacking is een techniek waarbij je een nieuwe gewoonte koppelt aan een bestaande. De bestaande gewoonte fungeert als de cue voor de nieuwe.
+
+"Na [huidige gewoonte] zal ik [nieuwe gewoonte] doen."
+
+Voorbeeld: "Na het inschenken van mijn ochtendkoffie zal ik drie minuten in mijn dagboek schrijven." Door gewoonten te stapelen, bouw je een routine-keten op die zichzelf versterkt.
+
+## Implementation intentions
+
+Onderzoek van Peter Gollwitzer toont aan dat het specificeren van wanneer, waar en hoe je een gewoonte uitvoert de kans op succes drastisch vergroot. In plaats van "ik ga meer mediteren" zeg je: "Elke werkdag om 7:30 uur, in mijn slaapkamer op het kussen, zal ik tien minuten mediteren."
+
+Implementation intentions reduceren de cognitieve belasting omdat je niet elke dag opnieuw hoeft te beslissen wanneer je iets doet. De beslissing is al genomen.
+
+## Gewoonten bijhouden — habit trackers
+
+Een habit tracker is een eenvoudige manier om je vooruitgang bij te houden. Je markeert elke dag dat je een gewoonte hebt uitgevoerd. James Clear noemt dit het "niet-doorbreken van de keten" — elke dag een vinkje zetten creëert een visuele keten die je motiveert voort te gaan.
+
+Habit trackers werken het best voor gewoonten die je dagelijks of meerdere keren per week wilt uitvoeren. Ze geven een gevoel van controle en zichtbare vooruitgang.
+
+## Omgaan met terugval
+
+Terugval is normaal en hoort bij het proces van gedragsverandering. De gevaarlijkste denkfout is het "alles-of-niets" denken: één gemiste dag betekent niet dat alles mislukt is. James Clear formuleert het als: "Never miss twice." Als je een dag overslaat, zorg dan dat je de volgende dag opnieuw begint.
+
+Onderzoekers onderscheiden een "lapse" (een tijdelijke terugval) van een "relapse" (terugkeer naar het oude patroon). Een lapse wordt een relapse als je er niet op terugkijkt met zelfcompassie en de gewoonte opnieuw oppakt.
+
+Identificeer triggersituaties — momenten waarop het moeilijk is de gewoonte vol te houden — en maak een plan: "Als [trigger] gebeurt, dan doe ik [alternatief gedrag]."
+
+## De twee-minuten regel
+
+Als een gewoonte minder dan twee minuten kost, doe het dan meteen. Veel goede gewoonten beginnen met een actie die twee minuten of minder duurt: je sportkleren aantrekken, je meditatie-app openen, één alinea lezen. Zodra je begonnen bent, is de drempel om door te gaan veel lager.
+
+## Identiteit en gewoonten
+
+James Clear benadrukt in "Atomic Habits" dat de meest duurzame gedragsverandering plaatsvindt als je je identiteit verandert, niet alleen je gedrag. In plaats van "ik probeer te stoppen met roken" zeg je "ik ben iemand die niet rookt." Elk klein gedrag dat consistent is met je gewenste identiteit, versterkt die identiteit en maakt het makkelijker de gewoonte vol te houden.
