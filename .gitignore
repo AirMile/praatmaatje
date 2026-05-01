@@ -1,0 +1,5 @@
+.env
+node_modules/
+documents/
+memory.json
+mood-log.json
